@@ -23,3 +23,5 @@ Việc lựa chọn vật liệu thiên nhiên trong thi công nội thất nhà
 Nói đến xu hướng lựa chọn vật liệu thi công nhà hàng 2018 thì chắc chắn không thể bỏ qua chất liệu kim loại. Thực tế mà nói đây là vật liệu phù hợp với phong cách thi công nhà hàn hiện đại, vừa dễ bảo dưỡng dễ vệ sinh vừa tác động nhất định đến cảm giác, ấn tượng của khách hàng. Vì vậy, vật liệu này cũng được xem là lựa chọn hàng đầu của rất nhiều nhà hàng hiện nay.
 
 Trên đây là một vài xu hướng lựa chọn vật liệu thi công nhà hàng 2018 hy vọng sẽ là những thông tin hữu ích dành cho bạn. Nếu bạn đang có nhu cầu cần tìm đơn vị thi công nhà hàng uy tín, hãy liên hệ với [Nội thất 9X](https://noithat9x.vn) chúng tôi ngay hôm nay để được tư vấn phương án lựa chọn vật liệu thi công nhà hàng phù hợp nhất cho phong cách thiết kế và không gian nhà hàng của bạn.
+
+Xem thêm: [Công ty thi công nhà hàng chuyên nghiệp và uy tín tại Hà Nội](https://github.com/noithat9x/thi-cong-noi-that-nha-hang/wiki/C%C3%B4ng-ty-thi-c%C3%B4ng-nh%C3%A0-h%C3%A0ng-chuy%C3%AAn-nghi%E1%BB%87p-v%C3%A0-uy-t%C3%ADn-t%E1%BA%A1i-H%C3%A0-N%E1%BB%99i)
